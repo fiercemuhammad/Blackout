@@ -3,7 +3,7 @@ title: "Blackout"
 github: "https://github.com/fiercemuhammad/Blackout"
 description: "Blackout is an esp32 wroom32u based device that includes a tft display with an rf module, it is flashed with bruce firm ware and is a portable pentest device like the flipper zero, i am building this because i connot afford a flipper zero but as a cybersecurity enthusiast i need this to study networking effectively"
 created_at: "2026-12-26"
-total_time: "1h 24m"
+total_time: "1h 54m"
 ---
 
 #26 Dec 2026
@@ -32,3 +32,12 @@ Wired all the components and made a custom Esp32 Wroom 32u board in cirkit, expo
 Timelapse: https://lapse.hackclub.com/timelapse/2V6EuQHzSOd1
 
 **Total time spent: 1h 12m**
+
+# December 27, 2026 (entry 2): Wrote the README.md in the repo
+<!-- fabricate:entry 8052 -->
+
+I wrote the Readme.md file in the repow ith the wiring and all the info
+
+Timelapse: https://lapse.hackclub.com/timelapse/MwEIfAStsmXy
+
+**Total time spent: 30m**
